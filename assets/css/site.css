@@ -299,6 +299,9 @@ main { position: relative; z-index: 2; background: var(--cream); margin-bottom: 
 .toc a { display: block; text-decoration: none; color: var(--muted); font-weight: 600; font-size: 14px; line-height: 1.4; padding: 6px 10px; border-radius: 10px; margin: 0 -10px; transition: background .2s, color .2s; }
 .toc a.is-on, .toc a:hover { color: var(--ink); background: #f6efe1; font-weight: 800; }
 .doc { background: var(--card); border-radius: 32px; padding: 48px 56px 56px; box-shadow: var(--shadow); color: var(--body); font-size: 16px; line-height: 1.65; }
+.legal > * { min-width: 0; }
+.doc, .toc, .card { overflow-wrap: anywhere; }
+.doc img, .doc table { max-width: 100%; }
 .doc h1 { display: none; }
 .doc h2 { color: var(--ink); font-size: 24px; font-weight: 800; margin: 40px 0 12px; scroll-margin-top: 110px; }
 .doc h2:first-of-type { margin-top: 12px; }
@@ -374,7 +377,7 @@ main { position: relative; z-index: 2; background: var(--cream); margin-bottom: 
   .shelf { grid-template-columns: repeat(4, 1fr); row-gap: 28px; }
   .friend-row { grid-template-columns: repeat(3, 1fr); }
   .book-grid { grid-template-columns: 1fr; }
-  .legal { grid-template-columns: 1fr; } .toc { position: static; }
+  .legal { grid-template-columns: minmax(0, 1fr); } .toc { position: static; }
   .form-row, .del-form { grid-template-columns: 1fr; }
 }
 @media (max-width: 860px) {
