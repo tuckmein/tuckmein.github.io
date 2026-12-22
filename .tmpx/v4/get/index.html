@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tuck Me In</title>
+<script>
+// The QR code lands here: iPhone and iPad go to the App Store, everything else to the site's download section.
+var APP_STORE = '';  // TODO: the App Store link, once the listing is live
+var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+location.replace(ios && APP_STORE ? APP_STORE : '../#indir');
+</script></head><body></body></html>
